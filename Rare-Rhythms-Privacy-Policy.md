@@ -1,6 +1,6 @@
 # Privacy Policy for Rare Rhythms Chrome Extension
 
-Last updated: [Date]
+Last updated: 4th October 2024
 
 ## Introduction
 
